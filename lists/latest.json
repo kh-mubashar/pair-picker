@@ -1,6 +1,6 @@
 {
- "date": "2026-12-20",
- "generated_at": "2026-12-20T00:30:02Z",
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T00:35:47Z",
  "rules": {
   "top_n": 100,
   "hold_rank": 120,
@@ -11,15 +11,15 @@
  },
  "counts": {
   "ranked": 120,
-  "on_hyperliquid": 69,
-  "buyable": 32
+  "on_hyperliquid": 67,
+  "buyable": 31
  },
  "coins": [
   {
    "rank": 1,
    "symbol": "BTC",
    "hl_name": "BTC",
-   "mainnet_volume_usd": 2044020558.0,
+   "mainnet_volume_usd": 2545958973.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
@@ -28,7 +28,7 @@
    "rank": 2,
    "symbol": "ETH",
    "hl_name": "ETH",
-   "mainnet_volume_usd": 1032159138.0,
+   "mainnet_volume_usd": 546649610.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
@@ -37,7 +37,7 @@
    "rank": 3,
    "symbol": "BNB",
    "hl_name": "BNB",
-   "mainnet_volume_usd": 4763415.0,
+   "mainnet_volume_usd": 4073854.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
@@ -46,7 +46,7 @@
    "rank": 4,
    "symbol": "XRP",
    "hl_name": "XRP",
-   "mainnet_volume_usd": 28572550.0,
+   "mainnet_volume_usd": 24774758.0,
    "on_mainnet": true,
    "on_testnet": false,
    "buyable": false
@@ -55,7 +55,7 @@
    "rank": 5,
    "symbol": "SOL",
    "hl_name": "SOL",
-   "mainnet_volume_usd": 122980131.0,
+   "mainnet_volume_usd": 129560384.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
@@ -64,7 +64,7 @@
    "rank": 7,
    "symbol": "TRX",
    "hl_name": "TRX",
-   "mainnet_volume_usd": 1130545.0,
+   "mainnet_volume_usd": 1379332.0,
    "on_mainnet": true,
    "on_testnet": false,
    "buyable": false
@@ -73,7 +73,7 @@
    "rank": 8,
    "symbol": "HYPE",
    "hl_name": "HYPE",
-   "mainnet_volume_usd": 191732985.0,
+   "mainnet_volume_usd": 259310519.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
@@ -82,7 +82,7 @@
    "rank": 9,
    "symbol": "ZEC",
    "hl_name": "ZEC",
-   "mainnet_volume_usd": 98152193.0,
+   "mainnet_volume_usd": 103014406.0,
    "on_mainnet": true,
    "on_testnet": false,
    "buyable": false
@@ -91,7 +91,7 @@
    "rank": 11,
    "symbol": "DOGE",
    "hl_name": "DOGE",
-   "mainnet_volume_usd": 8329994.0,
+   "mainnet_volume_usd": 16490007.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
@@ -100,7 +100,7 @@
    "rank": 12,
    "symbol": "XMR",
    "hl_name": "XMR",
-   "mainnet_volume_usd": 15074397.0,
+   "mainnet_volume_usd": 15815858.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
@@ -109,7 +109,7 @@
    "rank": 13,
    "symbol": "LINK",
    "hl_name": "LINK",
-   "mainnet_volume_usd": 3542942.0,
+   "mainnet_volume_usd": 2845341.0,
    "on_mainnet": true,
    "on_testnet": false,
    "buyable": false
@@ -118,7 +118,7 @@
    "rank": 15,
    "symbol": "ADA",
    "hl_name": "ADA",
-   "mainnet_volume_usd": 4927403.0,
+   "mainnet_volume_usd": 3560830.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
@@ -127,16 +127,16 @@
    "rank": 16,
    "symbol": "XLM",
    "hl_name": "XLM",
-   "mainnet_volume_usd": 1104665.0,
+   "mainnet_volume_usd": 654881.0,
    "on_mainnet": true,
    "on_testnet": true,
-   "buyable": true
+   "buyable": false
   },
   {
    "rank": 17,
    "symbol": "BCH",
    "hl_name": "BCH",
-   "mainnet_volume_usd": 916596.0,
+   "mainnet_volume_usd": 962965.0,
    "on_mainnet": true,
    "on_testnet": false,
    "buyable": false
@@ -145,34 +145,34 @@
    "rank": 18,
    "symbol": "LTC",
    "hl_name": "LTC",
-   "mainnet_volume_usd": 7731092.0,
+   "mainnet_volume_usd": 3862445.0,
    "on_mainnet": true,
    "on_testnet": false,
    "buyable": false
   },
   {
    "rank": 19,
-   "symbol": "NEAR",
-   "hl_name": "NEAR",
-   "mainnet_volume_usd": 25144599.0,
-   "on_mainnet": true,
-   "on_testnet": true,
-   "buyable": true
-  },
-  {
-   "rank": 20,
    "symbol": "CC",
    "hl_name": "CC",
-   "mainnet_volume_usd": 502386.0,
+   "mainnet_volume_usd": 370771.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": false
   },
   {
+   "rank": 20,
+   "symbol": "NEAR",
+   "hl_name": "NEAR",
+   "mainnet_volume_usd": 25423854.0,
+   "on_mainnet": true,
+   "on_testnet": true,
+   "buyable": true
+  },
+  {
    "rank": 21,
    "symbol": "UNI",
    "hl_name": "UNI",
-   "mainnet_volume_usd": 7477811.0,
+   "mainnet_volume_usd": 4649970.0,
    "on_mainnet": true,
    "on_testnet": false,
    "buyable": false
@@ -181,7 +181,7 @@
    "rank": 22,
    "symbol": "AVAX",
    "hl_name": "AVAX",
-   "mainnet_volume_usd": 3034513.0,
+   "mainnet_volume_usd": 2471178.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
@@ -190,43 +190,43 @@
    "rank": 23,
    "symbol": "SUI",
    "hl_name": "SUI",
-   "mainnet_volume_usd": 4320553.0,
+   "mainnet_volume_usd": 3782901.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
+  },
+  {
+   "rank": 25,
+   "symbol": "GRAM",
+   "hl_name": "GRAM",
+   "mainnet_volume_usd": 828853.0,
+   "on_mainnet": true,
+   "on_testnet": true,
+   "buyable": false
   },
   {
    "rank": 26,
-   "symbol": "GRAM",
-   "hl_name": "GRAM",
-   "mainnet_volume_usd": 720414.0,
-   "on_mainnet": true,
-   "on_testnet": true,
-   "buyable": false
-  },
-  {
-   "rank": 27,
    "symbol": "HBAR",
    "hl_name": "HBAR",
-   "mainnet_volume_usd": 789563.0,
-   "on_mainnet": true,
-   "on_testnet": true,
-   "buyable": false
-  },
-  {
-   "rank": 28,
-   "symbol": "TAO",
-   "hl_name": "TAO",
-   "mainnet_volume_usd": 12424103.0,
+   "mainnet_volume_usd": 1105499.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
   },
   {
-   "rank": 29,
+   "rank": 27,
+   "symbol": "TAO",
+   "hl_name": "TAO",
+   "mainnet_volume_usd": 9191893.0,
+   "on_mainnet": true,
+   "on_testnet": true,
+   "buyable": true
+  },
+  {
+   "rank": 28,
    "symbol": "SHIB",
    "hl_name": "kSHIB",
-   "mainnet_volume_usd": 423598.0,
+   "mainnet_volume_usd": 733310.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": false
@@ -235,16 +235,25 @@
    "rank": 32,
    "symbol": "ENA",
    "hl_name": "ENA",
-   "mainnet_volume_usd": 28090353.0,
+   "mainnet_volume_usd": 28116156.0,
    "on_mainnet": true,
    "on_testnet": false,
    "buyable": false
   },
   {
-   "rank": 34,
+   "rank": 33,
    "symbol": "PEPE",
    "hl_name": "kPEPE",
-   "mainnet_volume_usd": 12755704.0,
+   "mainnet_volume_usd": 6412119.0,
+   "on_mainnet": true,
+   "on_testnet": true,
+   "buyable": true
+  },
+  {
+   "rank": 35,
+   "symbol": "VVV",
+   "hl_name": "VVV",
+   "mainnet_volume_usd": 25602534.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
@@ -253,97 +262,88 @@
    "rank": 37,
    "symbol": "AAVE",
    "hl_name": "AAVE",
-   "mainnet_volume_usd": 8929445.0,
+   "mainnet_volume_usd": 4641834.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
   },
   {
-   "rank": 38,
-   "symbol": "VVV",
-   "hl_name": "VVV",
-   "mainnet_volume_usd": 7406273.0,
-   "on_mainnet": true,
-   "on_testnet": true,
-   "buyable": true
-  },
-  {
-   "rank": 41,
+   "rank": 42,
    "symbol": "MORPHO",
    "hl_name": "MORPHO",
-   "mainnet_volume_usd": 1743269.0,
+   "mainnet_volume_usd": 1144856.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
   },
   {
-   "rank": 45,
+   "rank": 46,
    "symbol": "SKY",
    "hl_name": "SKY",
-   "mainnet_volume_usd": 889547.0,
+   "mainnet_volume_usd": 472946.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": false
   },
   {
-   "rank": 46,
-   "symbol": "ONDO",
-   "hl_name": "ONDO",
-   "mainnet_volume_usd": 1827871.0,
-   "on_mainnet": true,
-   "on_testnet": true,
-   "buyable": true
-  },
-  {
    "rank": 47,
-   "symbol": "ASTER",
-   "hl_name": "ASTER",
-   "mainnet_volume_usd": 1116265.0,
-   "on_mainnet": true,
-   "on_testnet": true,
-   "buyable": true
-  },
-  {
-   "rank": 48,
    "symbol": "DOT",
    "hl_name": "DOT",
-   "mainnet_volume_usd": 795233.0,
+   "mainnet_volume_usd": 730327.0,
    "on_mainnet": true,
    "on_testnet": false,
    "buyable": false
   },
   {
+   "rank": 48,
+   "symbol": "ASTER",
+   "hl_name": "ASTER",
+   "mainnet_volume_usd": 2756673.0,
+   "on_mainnet": true,
+   "on_testnet": true,
+   "buyable": true
+  },
+  {
    "rank": 49,
-   "symbol": "PUMP",
-   "hl_name": "PUMP",
-   "mainnet_volume_usd": 8800421.0,
+   "symbol": "ALGO",
+   "hl_name": "ALGO",
+   "mainnet_volume_usd": 4431014.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
   },
   {
    "rank": 50,
+   "symbol": "PUMP",
+   "hl_name": "PUMP",
+   "mainnet_volume_usd": 7182162.0,
+   "on_mainnet": true,
+   "on_testnet": true,
+   "buyable": true
+  },
+  {
+   "rank": 51,
    "symbol": "WLD",
    "hl_name": "WLD",
-   "mainnet_volume_usd": 11381437.0,
+   "mainnet_volume_usd": 7827492.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
   },
   {
    "rank": 52,
-   "symbol": "ALGO",
-   "hl_name": "ALGO",
-   "mainnet_volume_usd": 1794349.0,
+   "symbol": "ONDO",
+   "hl_name": "ONDO",
+   "mainnet_volume_usd": 26636029.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
   },
   {
-   "rank": 53,
+   "rank": 54,
    "symbol": "ICP",
    "hl_name": "ICP",
-   "mainnet_volume_usd": 1613550.0,
+   "mainnet_volume_usd": 1447649.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
@@ -352,7 +352,7 @@
    "rank": 55,
    "symbol": "ETC",
    "hl_name": "ETC",
-   "mainnet_volume_usd": 375404.0,
+   "mainnet_volume_usd": 193278.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": false
@@ -361,34 +361,25 @@
    "rank": 56,
    "symbol": "ARB",
    "hl_name": "ARB",
-   "mainnet_volume_usd": 3218709.0,
+   "mainnet_volume_usd": 2726550.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
   },
   {
-   "rank": 60,
+   "rank": 61,
    "symbol": "MNT",
    "hl_name": "MNT",
-   "mainnet_volume_usd": 768575.0,
+   "mainnet_volume_usd": 299615.0,
    "on_mainnet": true,
    "on_testnet": false,
    "buyable": false
   },
   {
-   "rank": 61,
+   "rank": 63,
    "symbol": "JUP",
    "hl_name": "JUP",
-   "mainnet_volume_usd": 1210866.0,
-   "on_mainnet": true,
-   "on_testnet": true,
-   "buyable": true
-  },
-  {
-   "rank": 62,
-   "symbol": "LIT",
-   "hl_name": "LIT",
-   "mainnet_volume_usd": 6294804.0,
+   "mainnet_volume_usd": 1039771.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
@@ -397,241 +388,232 @@
    "rank": 64,
    "symbol": "POL",
    "hl_name": "POL",
-   "mainnet_volume_usd": 367458.0,
+   "mainnet_volume_usd": 307623.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": false
   },
   {
-   "rank": 65,
-   "symbol": "KAS",
-   "hl_name": "KAS",
-   "mainnet_volume_usd": 362730.0,
+   "rank": 66,
+   "symbol": "LIT",
+   "hl_name": "LIT",
+   "mainnet_volume_usd": 8858922.0,
    "on_mainnet": true,
    "on_testnet": true,
-   "buyable": false
+   "buyable": true
   },
   {
    "rank": 67,
-   "symbol": "RENDER",
-   "hl_name": "RENDER",
-   "mainnet_volume_usd": 642627.0,
+   "symbol": "KAS",
+   "hl_name": "KAS",
+   "mainnet_volume_usd": 460512.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": false
   },
   {
-   "rank": 70,
+   "rank": 69,
+   "symbol": "RENDER",
+   "hl_name": "RENDER",
+   "mainnet_volume_usd": 492535.0,
+   "on_mainnet": true,
+   "on_testnet": true,
+   "buyable": false
+  },
+  {
+   "rank": 72,
    "symbol": "ATOM",
    "hl_name": "ATOM",
-   "mainnet_volume_usd": 503339.0,
+   "mainnet_volume_usd": 396439.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": false
   },
   {
    "rank": 74,
-   "symbol": "INJ",
-   "hl_name": "INJ",
-   "mainnet_volume_usd": 1183028.0,
-   "on_mainnet": true,
-   "on_testnet": true,
-   "buyable": true
-  },
-  {
-   "rank": 75,
    "symbol": "CAKE",
    "hl_name": "CAKE",
-   "mainnet_volume_usd": 196667.0,
+   "mainnet_volume_usd": 115619.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": false
   },
   {
-   "rank": 78,
+   "rank": 77,
+   "symbol": "INJ",
+   "hl_name": "INJ",
+   "mainnet_volume_usd": 1771209.0,
+   "on_mainnet": true,
+   "on_testnet": true,
+   "buyable": true
+  },
+  {
+   "rank": 79,
    "symbol": "ZRO",
    "hl_name": "ZRO",
-   "mainnet_volume_usd": 5353036.0,
+   "mainnet_volume_usd": 2086011.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
   },
   {
-   "rank": 83,
-   "symbol": "FIL",
-   "hl_name": "FIL",
-   "mainnet_volume_usd": 1195721.0,
-   "on_mainnet": true,
-   "on_testnet": true,
-   "buyable": true
-  },
-  {
-   "rank": 84,
-   "symbol": "ETHFI",
-   "hl_name": "ETHFI",
-   "mainnet_volume_usd": 643482.0,
+   "rank": 80,
+   "symbol": "STRK",
+   "hl_name": "STRK",
+   "mainnet_volume_usd": 12608721.0,
    "on_mainnet": true,
    "on_testnet": false,
    "buyable": false
   },
   {
-   "rank": 85,
-   "symbol": "STX",
-   "hl_name": "STX",
-   "mainnet_volume_usd": 607581.0,
+   "rank": 83,
+   "symbol": "FIL",
+   "hl_name": "FIL",
+   "mainnet_volume_usd": 446153.0,
    "on_mainnet": true,
    "on_testnet": true,
+   "buyable": false
+  },
+  {
+   "rank": 85,
+   "symbol": "ETHFI",
+   "hl_name": "ETHFI",
+   "mainnet_volume_usd": 754222.0,
+   "on_mainnet": true,
+   "on_testnet": false,
    "buyable": false
   },
   {
    "rank": 86,
    "symbol": "DASH",
    "hl_name": "DASH",
-   "mainnet_volume_usd": 233345.0,
+   "mainnet_volume_usd": 188197.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": false
   },
   {
-   "rank": 90,
-   "symbol": "STRK",
-   "hl_name": "STRK",
-   "mainnet_volume_usd": 7577471.0,
+   "rank": 89,
+   "symbol": "STX",
+   "hl_name": "STX",
+   "mainnet_volume_usd": 308671.0,
    "on_mainnet": true,
-   "on_testnet": false,
+   "on_testnet": true,
    "buyable": false
   },
   {
-   "rank": 91,
+   "rank": 93,
    "symbol": "PYTH",
    "hl_name": "PYTH",
-   "mainnet_volume_usd": 1121784.0,
+   "mainnet_volume_usd": 474394.0,
    "on_mainnet": true,
    "on_testnet": true,
-   "buyable": true
+   "buyable": false
   },
   {
    "rank": 94,
-   "symbol": "APT",
-   "hl_name": "APT",
-   "mainnet_volume_usd": 901424.0,
-   "on_mainnet": true,
-   "on_testnet": true,
-   "buyable": false
-  },
-  {
-   "rank": 95,
    "symbol": "AERO",
    "hl_name": "AERO",
-   "mainnet_volume_usd": 1717382.0,
+   "mainnet_volume_usd": 2262562.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
   },
   {
-   "rank": 99,
-   "symbol": "TRUMP",
-   "hl_name": "TRUMP",
-   "mainnet_volume_usd": 2772034.0,
+   "rank": 96,
+   "symbol": "APT",
+   "hl_name": "APT",
+   "mainnet_volume_usd": 1227907.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": true
   },
   {
    "rank": 100,
+   "symbol": "TRUMP",
+   "hl_name": "TRUMP",
+   "mainnet_volume_usd": 2448489.0,
+   "on_mainnet": true,
+   "on_testnet": true,
+   "buyable": true
+  },
+  {
+   "rank": 101,
    "symbol": "BSV",
    "hl_name": "BSV",
-   "mainnet_volume_usd": 54483.0,
+   "mainnet_volume_usd": 36032.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": false
   },
   {
-   "rank": 103,
+   "rank": 105,
    "symbol": "TIA",
    "hl_name": "TIA",
-   "mainnet_volume_usd": 399215.0,
-   "on_mainnet": true,
-   "on_testnet": true,
-   "buyable": false
-  },
-  {
-   "rank": 107,
-   "symbol": "SPX",
-   "hl_name": "SPX",
-   "mainnet_volume_usd": 364926.0,
+   "mainnet_volume_usd": 440507.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": false
   },
   {
    "rank": 108,
-   "symbol": "GRASS",
-   "hl_name": "GRASS",
-   "mainnet_volume_usd": 408923.0,
+   "symbol": "SPX",
+   "hl_name": "SPX",
+   "mainnet_volume_usd": 474595.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": false
   },
   {
    "rank": 111,
-   "symbol": "MON",
-   "hl_name": "MON",
-   "mainnet_volume_usd": 5108109.0,
+   "symbol": "GRASS",
+   "hl_name": "GRASS",
+   "mainnet_volume_usd": 459030.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": false
   },
   {
-   "rank": 112,
+   "rank": 113,
    "symbol": "CRV",
    "hl_name": "CRV",
-   "mainnet_volume_usd": 1734587.0,
+   "mainnet_volume_usd": 1282686.0,
    "on_mainnet": true,
    "on_testnet": false,
    "buyable": false
   },
   {
-   "rank": 113,
-   "symbol": "STABLE",
-   "hl_name": "STABLE",
-   "mainnet_volume_usd": 42937.0,
+   "rank": 114,
+   "symbol": "MON",
+   "hl_name": "MON",
+   "mainnet_volume_usd": 2127044.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": false
   },
   {
-   "rank": 115,
-   "symbol": "PENGU",
-   "hl_name": "PENGU",
-   "mainnet_volume_usd": 604175.0,
+   "rank": 116,
+   "symbol": "LUNC",
+   "hl_name": "kLUNC",
+   "mainnet_volume_usd": 360515.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": false
   },
   {
    "rank": 117,
-   "symbol": "VIRTUAL",
-   "hl_name": "VIRTUAL",
-   "mainnet_volume_usd": 1735868.0,
+   "symbol": "STABLE",
+   "hl_name": "STABLE",
+   "mainnet_volume_usd": 39376.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": false
   },
   {
    "rank": 118,
-   "symbol": "SEI",
-   "hl_name": "SEI",
-   "mainnet_volume_usd": 279501.0,
-   "on_mainnet": true,
-   "on_testnet": false,
-   "buyable": false
-  },
-  {
-   "rank": 120,
-   "symbol": "LUNC",
-   "hl_name": "kLUNC",
-   "mainnet_volume_usd": 138162.0,
+   "symbol": "PENGU",
+   "hl_name": "PENGU",
+   "mainnet_volume_usd": 362877.0,
    "on_mainnet": true,
    "on_testnet": true,
    "buyable": false
